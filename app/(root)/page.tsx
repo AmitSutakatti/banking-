@@ -2,7 +2,15 @@ import React from 'react'
 
 const Home = () => {
   return (
-    <div> Home</div>
+    <section className='home'> Home
+    <div>
+      <div className='home-content'>
+        <header className='home-header'>
+          Welcome ,Adrian!
+        </header>
+      </div>
+    </div>
+    </section>
   )
 }
 
